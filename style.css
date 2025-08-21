@@ -12,9 +12,15 @@ justify-content: center;
 .chamada-texto{
     
 }
+img{
+     height: 200px;
+}
 
-
-
+.categoria-videos{
+      display: flex;
+      overflow: auto;
+      gap: 10px;
+}
 
 
 
